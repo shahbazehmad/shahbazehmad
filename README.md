@@ -4,7 +4,7 @@
 
 ### Electrical engineering enthusiast building web apps for learning, media, fitness and business
 
-Based in Iváncsa, Hungary &nbsp;·&nbsp; Next.js · TypeScript · Python · Vercel
+Based in Budapest, Hungary &nbsp;·&nbsp; Next.js · TypeScript · Python · Vercel
 
 </div>
 
